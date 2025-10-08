@@ -14,7 +14,7 @@ public class PersonTest {
     Person person;
 
     @BeforeEach
-    void setUp() {
+    void setup() {
         person = new Person("Paul", "McCartney", new Date(getDateYear(2000), Calendar.JANUARY, 1),
                 true, true, true, 0);
     }
